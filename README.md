@@ -3,14 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,45:5B21B6,100:A855F7&height=190&section=header&text=AVILA-STACK&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=PLAYER%201%20%E2%80%A2%20DEVELOPER%20IN%20PROGRESS&descAlignY=60&descSize=14" />
 
-<a href="https://github.com/Avila-stack">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=3000&pause=900&color=C084FC&center=true&vCenter=true&width=650&height=45&lines=LOADING+DEVELOPER+PROFILE...;BUILDING+IDEAS+INTO+CODE;INSERT+COFFEE%2C+COMPILE%2C+REPEAT" alt="Typing SVG" />
-</a>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Avila-stack&style=for-the-badge&color=7E22CE&label=PROFILE+VIEWS)
-![GitHub followers](https://img.shields.io/github/followers/Avila-stack?style=for-the-badge&color=9333EA&label=FOLLOWERS)
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=3000&pause=900&color=C084FC&center=true&vCenter=true&width=650&height=45&lines=LOADING+DEVELOPER+PROFILE...;BUILDING+IDEAS+INTO+CODE;INSERT+COFFEE%2C+COMPILE%2C+REPEAT" alt="Typing SVG" />
 
 </div>
 
@@ -21,24 +14,24 @@
 ```text
 ┌──────────────────────────────────────────────────────────┐
 │  PLAYER: AVILA-STACK                                      │
-│  CLASS:  Computer Science Student                         │
-│  MODE:   Learning • Building • Exploring                  │
-│  QUEST:  Turning ideas into useful software               │
-│  STATUS: ███████████████░░░  LEVELING UP                  │
+│  CLASS:  Estudante de Ciência da Computação               │
+│  MODE:   Aprendendo • Desenvolvendo • Explorando          │
+│  QUEST:  Transformar ideias em soluções com código        │
+│  STATUS: ███████████████░░░  EVOLUINDO                    │
 └──────────────────────────────────────────────────────────┘
 ```
 
-Hey! I'm a Computer Science student interested in software development, problem-solving and technology. I enjoy exploring different tools, building projects and learning something new with every challenge.
+Olá! Sou estudante de Ciência da Computação e tenho interesse em desenvolvimento de software, resolução de problemas e tecnologia. Gosto de explorar ferramentas, desenvolver projetos e aprender algo novo a cada desafio.
 
-- 🎮 Gamer at heart, developer by choice.
-- 💻 Interested in web development, mobile apps and back-end.
-- 🚀 Always learning and experimenting with new technologies.
+- 🎮 Gamer por paixão, desenvolvedor por escolha.
+- 💻 Interesse em desenvolvimento web, aplicações mobile e back-end.
+- 🚀 Sempre aprendendo e experimentando novas tecnologias.
 
 ---
 
 ## 🧰 TECH INVENTORY
 
-*My current toolbox — technologies I've studied, explored or used in projects.*
+*Tecnologias que estudei, explorei ou utilizei em projetos.*
 
 ### 💜 Languages
 <p>
@@ -72,41 +65,30 @@ Hey! I'm a Computer Science student interested in software development, problem-
   <img src="https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=F05032" />
   <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/VS_Code-18181B?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
-  <img src="https://img.shields.io/badge/ Linux_%2F_WSL-18181B?style=for-the-badge&logo=linux&logoColor=FCC624" />
+  <img src="https://img.shields.io/badge/Linux_%2F_WSL-18181B?style=for-the-badge&logo=linux&logoColor=FCC624" />
 </p>
 
 ---
 
-## 🕹️ FEATURED QUEST
+## 🕹️ FEATURED PROJECT
 
-### 🚌 BuszApp — Urban Mobility
+### 🚌 BuszApp — Mobilidade Urbana
 
-A mobility app concept focused on making public transportation easier to understand and plan.
+Um projeto de aplicativo voltado à mobilidade urbana, com foco em facilitar o acesso às informações do transporte público e ajudar passageiros a planejarem seus deslocamentos.
 
-**Main ideas and features:**
-- Real-time bus location and estimated arrival at stops.
-- Route information and stop listings.
-- Balance and transport card features.
-- User accounts and passenger feedback.
+**Principais funcionalidades:**
+- Localização dos ônibus em tempo real e previsão de chegada aos pontos.
+- Informações sobre linhas e itinerários.
+- Consulta de saldo e recursos relacionados ao cartão de transporte.
+- Cadastro de usuários e envio de feedback.
 
-**Stack explored:** React Native, Expo, TypeScript and React.
-
----
-
-## 📊 PLAYER STATS
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Avila-stack&show_icons=true&hide_border=true&bg_color=0D0718&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Avila-stack&layout=compact&hide_border=true&bg_color=0D0718&title_color=C084FC&text_color=E9D5FF" alt="Most used languages" />
-  <br/>
-  <img width="80%" src="https://streak-stats.demolab.com?user=Avila-stack&hide_border=true&background=0D0718&ring=A855F7&fire=C084FC&currStreakLabel=E9D5FF&sideLabels=C084FC&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
-</div>
+**Tecnologias utilizadas no projeto:** React Native, Expo, TypeScript e React.
 
 ---
 
 ## 🎮 EXTRA LIFE
 
-Some games that have been part of my player journey:
+Alguns jogos que fazem parte da minha jornada como player:
 
 <p align="center">
   <img src="https://img.shields.io/badge/Counter--Strike-2-18181B?style=for-the-badge&logo=counterstrike&logoColor=FFFFFF" />
@@ -123,7 +105,7 @@ Some games that have been part of my player journey:
 
 ### ✨ GAME OVER? NEVER. JUST ANOTHER TRY.
 
-*Thanks for visiting my profile. Feel free to explore my repositories!*
+*Obrigado pela visita! Fique à vontade para explorar meus repositórios.*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,45:5B21B6,100:A855F7&height=110&section=footer" />
 
