@@ -23,8 +23,7 @@
 
 Olá! Sou estudante de Ciência da Computação e tenho interesse em desenvolvimento de software, resolução de problemas e tecnologia. Gosto de explorar ferramentas, desenvolver projetos e aprender algo novo a cada desafio.
 
-- 🎮 Gamer por paixão, desenvolvedor por escolha.
-- 💻 Interesse em desenvolvimento web, aplicações mobile e back-end.
+- 💻 Desenvolvimento web, aplicações mobile e full-stack.
 - 🚀 Sempre aprendendo e experimentando novas tecnologias.
 
 ---
@@ -83,21 +82,6 @@ Um projeto de aplicativo voltado à mobilidade urbana, com foco em facilitar o a
 - Cadastro de usuários e envio de feedback.
 
 **Tecnologias utilizadas no projeto:** React Native, Expo, TypeScript e React.
-
----
-
-## 🎮 EXTRA LIFE
-
-Alguns jogos que fazem parte da minha jornada como player:
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Counter--Strike-2-18181B?style=for-the-badge&logo=counterstrike&logoColor=FFFFFF" />
-  <img src="https://img.shields.io/badge/VALORANT-18181B?style=for-the-badge&logo=valorant&logoColor=FA4454" />
-  <img src="https://img.shields.io/badge/Minecraft-18181B?style=for-the-badge&logo=minecraft&logoColor=62B47A" />
-  <img src="https://img.shields.io/badge/Elden_Ring-18181B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Sekiro-18181B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Red_Dead_Redemption-18181B?style=for-the-badge" />
-</p>
 
 ---
 
