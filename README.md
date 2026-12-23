@@ -49,7 +49,6 @@ Olá! Sou estudante de Ciência da Computação e tenho interesse em desenvolvim
   <img src="https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/React_Native-18181B?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Node.js-18181B?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
-  <img src="https://img.shields.io/badge/Flask-18181B?style=for-the-badge&logo=flask&logoColor=FFFFFF" />
 </p>
 
 ### 🗄️ Databases
