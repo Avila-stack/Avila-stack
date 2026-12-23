@@ -17,7 +17,7 @@
 │  CLASS:  Estudante de Ciência da Computação               │
 │  MODE:   Aprendendo • Desenvolvendo • Explorando          │
 │  QUEST:  Transformar ideias em soluções com código        │
-│  STATUS: ███████████████░░░  EVOLUINDO                    │
+│  STATUS: ███████████████░░░  LEVELING UP                  │
 └──────────────────────────────────────────────────────────┘
 ```
 
