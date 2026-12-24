@@ -33,6 +33,60 @@ Uso IA como parte do desenvolvimento, principalmente o Claude Code, e valido o r
 
 ---
 
+## 🌳 SKILL TREE
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💻 Desenvolvimento Web
+
+- Interfaces com React, Next.js e TypeScript
+- Back-end com Node.js, Express e Python
+- Páginas responsivas com HTML e CSS
+- Aplicações full-stack
+- Dashboards e relatórios escaláveis
+
+</td>
+<td width="50%" valign="top">
+
+### 🔌 APIs & Dados
+
+- APIs REST
+- Modelagem de banco de dados
+- MongoDB, PostgreSQL, MySQL e Redis
+- Migrações de banco
+- Integrações financeiras
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 UI/UX
+
+- Criação de design system
+- Componentes reutilizáveis
+- Layout pensado para celular
+- Estados de carregamento e telas vazias
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ Qualidade & Processos
+
+- Testes automatizados com pytest
+- Roteiros de teste e validação de telas
+- Validação e sanitização de entradas
+- Claude Code no desenvolvimento e na revisão
+- Scrum e Kanban
+
+</td>
+</tr>
+</table>
+
+---
+
 ## 🧰 TECH INVENTORY
 
 ### 💜 Main loadout
