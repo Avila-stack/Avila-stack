@@ -24,7 +24,10 @@
 └──────────────────────────────────────────────────────────┘
 ```
 
-Sou estudante de Ciência da Computação. Trabalho com interfaces em React e TypeScript, APIs, bancos de dados e testes.
+Olá! Sou estudante de Ciência da Computação e tenho interesse em desenvolvimento de software, resolução de problemas e tecnologia. Gosto de explorar ferramentas, desenvolver projetos e aprender algo novo a cada desafio. Atualmente trabalho com interfaces em React e TypeScript, APIs, bancos de dados e testes.
+
+- 💻 Desenvolvimento web, aplicações mobile e full-stack.
+- 🚀 Sempre aprendendo e experimentando novas tecnologias.
 
 Uso IA como parte do desenvolvimento, principalmente o Claude Code, e valido o resultado com testes e conferência das regras de negócio.
 
