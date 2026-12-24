@@ -119,36 +119,6 @@ Uso IA como parte do desenvolvimento, principalmente o Claude Code, e valido o r
 
 ---
 
-## 🏆 ACHIEVEMENTS UNLOCKED
-
-### 🤖 Anthropic
-
-11 cursos concluídos em 2026, entre eles:
-
-- Claude Code in Action
-- Claude Code 101
-- Introduction to agent skills
-- Introduction to subagents
-- AI Fluency: Framework & Foundations
-- AI Capabilities and Limitations
-
-### 💻 Desenvolvimento e dados
-
-| Curso | Instituição | Carga horária |
-| --- | --- | --- |
-| PHP 7 | Udemy | 73h |
-| Conceitos e Fundamentos: Algoritmos e Programação Orientada a Objetos com Swift | Instituto de Pesquisas Eldorado | 50h |
-| PostgreSQL | Udemy | 40h |
-| TypeScript | Danki Code | 20h |
-| JavaScript | UNOPLUS | 20h |
-| Gestão e Análise de Dados | UNOPLUS | 20h |
-| MongoDB | Udemy | 17,5h |
-| Redis | Udemy | 6h |
-| MVC | Full Cycle | 5h |
-| Clean Architecture | Full Cycle | 5h |
-
----
-
 ## 🕹️ FEATURED PROJECTS
 
 ### 🚌 [BusZapp](https://github.com/matheusperin161/BusZapp) · projeto em equipe
