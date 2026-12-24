@@ -78,7 +78,6 @@ Uso IA como parte do desenvolvimento, principalmente o Claude Code, e valido o r
 - Testes automatizados com pytest
 - Roteiros de teste e validação de telas
 - Validação e sanitização de entradas
-- Claude Code no desenvolvimento e na revisão
 - Scrum e Kanban
 
 </td>
