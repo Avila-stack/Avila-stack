@@ -24,11 +24,9 @@
 └──────────────────────────────────────────────────────────┘
 ```
 
-Sou estudante de Ciência da Computação e estagiário de engenharia na Solvefy desde setembro de 2025. Trabalho com interfaces em React e TypeScript, APIs, bancos de dados e testes.
+Sou estudante de Ciência da Computação. Trabalho com interfaces em React e TypeScript, APIs, bancos de dados e testes.
 
 Uso IA como parte do desenvolvimento, principalmente o Claude Code, e valido o resultado com testes e conferência das regras de negócio.
-
-Na Solvefy, já implementei filas e cache e otimizei consultas para dar escalabilidade a páginas administrativas. Sou direto, mão na massa e busco soluções simples.
 
 ---
 
@@ -53,7 +51,6 @@ Na Solvefy, já implementei filas e cache e otimizei consultas para dar escalabi
   <img src="https://img.shields.io/badge/React_Native-18181B?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
   <img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/PHP-18181B?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
-  <img src="https://img.shields.io/badge/Flask-18181B?style=for-the-badge&logo=flask&logoColor=FFFFFF" alt="Flask" />
   <img src="https://img.shields.io/badge/PostgreSQL-18181B?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MySQL-18181B?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
   <img src="https://img.shields.io/badge/Redis-18181B?style=for-the-badge&logo=redis&logoColor=FF4438" alt="Redis" />
@@ -68,7 +65,9 @@ Na Solvefy, já implementei filas e cache e otimizei consultas para dar escalabi
 
 ## 🏆 ACHIEVEMENTS UNLOCKED
 
-11 cursos da Anthropic concluídos em 2026, entre eles:
+### 🤖 Anthropic
+
+11 cursos concluídos em 2026, entre eles:
 
 - Claude Code in Action
 - Claude Code 101
@@ -76,6 +75,21 @@ Na Solvefy, já implementei filas e cache e otimizei consultas para dar escalabi
 - Introduction to subagents
 - AI Fluency: Framework & Foundations
 - AI Capabilities and Limitations
+
+### 💻 Desenvolvimento e dados
+
+| Curso | Instituição | Carga horária |
+| --- | --- | --- |
+| PHP 7 | Udemy | 73h |
+| Conceitos e Fundamentos: Algoritmos e Programação Orientada a Objetos com Swift | Instituto de Pesquisas Eldorado | 50h |
+| PostgreSQL | Udemy | 40h |
+| TypeScript | Danki Code | 20h |
+| JavaScript | UNOPLUS | 20h |
+| Gestão e Análise de Dados | UNOPLUS | 20h |
+| MongoDB | Udemy | 17,5h |
+| Redis | Udemy | 6h |
+| MVC | Full Cycle | 5h |
+| Clean Architecture | Full Cycle | 5h |
 
 ---
 
@@ -98,7 +112,7 @@ Um projeto de aplicativo voltado à mobilidade urbana, com foco em facilitar o a
 
 **App:** `React Native` `Expo` `TypeScript` `React`
 
-**Web e API:** `Python` `Flask` `PostgreSQL` `JavaScript`
+**Web e API:** `Python` `PostgreSQL` `JavaScript`
 
 ### 🚗 [Carona Universitária](https://github.com/diogoBenedet/deploy-caronas) · projeto em equipe
 
