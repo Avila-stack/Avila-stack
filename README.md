@@ -1,7 +1,7 @@
 <!-- PROFILE HEADER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,45:5B21B6,100:A855F7&height=190&section=header&text=GUILHERME%20AVILA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=PLAYER%201%20%E2%80%A2%20SOFTWARE%20ENGINEERING%20INTERN&descAlignY=60&descSize=14" alt="Guilherme Ávila" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,45:5B21B6,100:A855F7&height=190&section=header&text=GUILHERME%20AVILA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=PLAYER%201%20%E2%80%A2%20SOFTWARE%20ENGINEERING&descAlignY=60&descSize=14" alt="Guilherme Ávila" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=3000&pause=900&color=C084FC&center=true&vCenter=true&width=650&height=45&lines=LOADING+DEVELOPER+PROFILE...;REACT+%2B+TYPESCRIPT+%2B+NODE.JS;INSERT+COFFEE%2C+COMPILE%2C+REPEAT" alt="React, TypeScript e Node.js" />
 
